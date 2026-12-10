@@ -179,9 +179,9 @@ footer{max-width:1040px;margin:96px auto 0;padding:22px;border-top:1px solid var
   <div class="dl">
     <div class="card">
       <h3>Soidyn Studio XBand</h3>
-      <p>The main app. Python and the 3D sound data are already inside, so you do not need to set up Python.</p>
+      <p>The main app. C++ Code and the 3D sound data are already inside.</p>
       <a class="dl-btn" href="https://github.com/Soidyn/Soidyn-Studio-XBand/releases/download/v1.0/Soidyn.Studio.XBand.zip" download="Soidyn.Studio.XBand.zip" rel="noopener">Download the app</a>
-      <p class="dl-meta">Version 1.0 &middot; ZIP archive &middot; about 31 MB<br>Built for Intel (x86_64) Macs</p>
+      <p class="dl-meta">Version 1.0 &middot; ZIP archive &middot; about 32 MB<br>Built for Intel and Silicons (x86_64) (ARM64) Macs</p>
       <p class="hash">SHA-256<code>20d05fd5106d950cfd36a43d2a7db0b2e1fbe4c339717f29939d578da7a16b92</code></p>
     </div>
     <div class="card">
@@ -209,7 +209,7 @@ footer{max-width:1040px;margin:96px auto 0;padding:22px;border-top:1px solid var
     <details><summary>The app says “Virtual input (Soidyn Driver) not found”</summary><p>The driver is not installed yet. Install Soidyn Driver first, then open the app again.</p></details>
     <details><summary>I hear no sound</summary><p>While the app runs, it sets your Mac’s sound output to Soidyn Driver, and it puts the old output back when you stop. Make sure the app that plays the sound uses that output, and that your headphones are connected.</p></details>
     <details><summary>Why does the app ask for microphone access?</summary><p>macOS uses that name for any audio input. The app only listens to Soidyn Driver. If you said no by mistake, turn it on in System Settings, under Privacy &amp; Security, then Microphone.</p></details>
-    <details><summary>Does it work on Apple silicon Macs?</summary><p>The app is built for Intel Macs. It has not been tested on Apple silicon yet, so it may not run. The driver installer supports both.</p></details>
+    <details><summary>Does it work on Apple silicon Macs?</summary><p>The app is built for Silicons and Intel Macs. It has not been tested on Apple silicon yet so 50/50. The driver installer supports both.</p></details>
     <details><summary>Where can I find the app’s log?</summary><p>The log is saved at <code>~/Library/Logs/SoidynStudioII.log</code>. It helps a lot when you report a problem.</p></details>
   </div>
 </section>
@@ -222,7 +222,7 @@ footer{max-width:1040px;margin:96px auto 0;padding:22px;border-top:1px solid var
       <ul>
         <li>First release of Soidyn Studio XBand.</li>
         <li>3D sound for headphones from up to 32 input channels.</li>
-        <li>9.1.4 base layout plus up to 18 objects.</li>
+        <li>9.1.6 base layout plus up to 18 objects.</li>
         <li>Live object positions over UDP and OSC, with a Reaper script.</li>
         <li>Render a soundtrack to a file.</li>
       </ul>
